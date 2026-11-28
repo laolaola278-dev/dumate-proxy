@@ -1,7 +1,5 @@
 # dumate-proxy
 
-把**百度搭子 DuMate**（qianfan 桌面版，个人积分额度）的登录态逆向成 **OpenAI / Anthropic 兼容**的本地 HTTP 接口。
-
 把**百度搭子 DuMate**（qianfan 桌面版，个人积分额度）的桌面端登录态转成 **OpenAI / Anthropic 兼容**的本地 HTTP 接口。
 
 一个独立进程，任何客户端（Cherry Studio、Open WebUI、LobeChat、LangChain、自家脚本）都能直接接，不需要插件宿主。
