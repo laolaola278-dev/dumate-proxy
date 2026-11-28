@@ -1,0 +1,19 @@
+{
+  "name": "dumate-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "百度搭子 DuMate 逆向代理：把本机桌面端登录态转成 OpenAI / Anthropic 兼容 HTTP 接口",
+  "bin": {
+    "dumate-proxy": "bin/dumate-proxy.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node bin/dumate-proxy.mjs serve",
+    "doctor": "node bin/dumate-proxy.mjs doctor",
+    "status": "node bin/dumate-proxy.mjs status",
+    "test": "node test/run.mjs"
+  }
+}
