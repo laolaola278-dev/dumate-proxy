@@ -59,16 +59,28 @@ flowchart LR
 
 ## 快速开始
 
+### 一键部署（推荐）
+
+```bash
+node scripts/deploy.mjs        # 或 npm run deploy
+```
+
+一条命令做完 **环境 → 登录 → 模型 → 自检 → 起服务**，七步全绿才算成功，末尾打印一行 `DEPLOY_RESULT` 供脚本判断。只验不起服务用 `node scripts/deploy.mjs --check`。
+
+### 分步（想看清每一步）
+
 ```powershell
 git clone https://github.com/laolaola278-dev/dumate-proxy.git
 cd dumate-proxy
 
-node bin\dumate-proxy.mjs doctor        # 1. 自检：路径、解密、模型清单
+node bin\dumate-proxy.mjs doctor           # 1. 自检：路径、解密、模型清单
 node bin\dumate-proxy.mjs login --desktop  # 2. 复用本机桌面端登录态
-node bin\dumate-proxy.mjs serve         # 3. 起服务
+node bin\dumate-proxy.mjs serve            # 3. 起服务
 ```
 
 打开 <http://127.0.0.1:8799/> 就是面板。Windows 也可以直接双击 `start.cmd`。
+
+> 完整部署手册（含**给 AI 的一键指令**、常驻自启、排错表、卸载）见 [DEPLOY.md](DEPLOY.md)。
 
 ```bash
 curl http://127.0.0.1:8799/v1/chat/completions \
@@ -176,6 +188,8 @@ node test/run.mjs server     # 只跑端到端套件
 
 ```text
 bin/dumate-proxy.mjs   CLI：serve / doctor / login / status / models / checkin / config
+scripts/deploy.mjs     一键部署（环境 → 登录 → 模型 → 自检 → 起服务）
+DEPLOY.md              部署手册：给 AI 的指令、常驻、排错、卸载
 src/
   config.mjs    配置与校验            paths.mjs     三平台路径定位
   auth.mjs      解密 / Cookie / csrf   console.mjs   管控面客户端

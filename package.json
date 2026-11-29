@@ -14,6 +14,8 @@
     "start": "node bin/dumate-proxy.mjs serve",
     "doctor": "node bin/dumate-proxy.mjs doctor",
     "status": "node bin/dumate-proxy.mjs status",
-    "test": "node test/run.mjs"
+    "test": "node test/run.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "deploy:check": "node scripts/deploy.mjs --check"
   }
 }
